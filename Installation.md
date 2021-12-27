@@ -7,3 +7,5 @@ Assuming you have completed everything in [Prerequisites](https://github.com/Rus
 * Once Visual Studio is finished building, you should be able to open "TresGame.uproject"
 
 If it asks you to disable any plugins or it says that the project has to be rebuilt manually, it means something went wrong with the steps above.
+
+Happy modding! 😄 
