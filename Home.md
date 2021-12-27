@@ -11,4 +11,4 @@
 Coming Soon!
 
 # Project Progress
-[Progress](https://github.com/RussellJerome/TresGame/wiki/Progress)
+[Progress](https://github.com/RussellJerome/TresGame/wiki/Progress) - Coming Soon!
