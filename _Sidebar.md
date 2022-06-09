@@ -12,4 +12,6 @@
 ## Documentation
 ### [Documentation](Documentation)
   * [VFX](VFX)
-    > [Workflow](VFX-04-Workflow)
+    * [Workflow](VFX-04-Workflow)
+      * Artist
+        * [Table of Contents - Texture Related](VFX-Artist-TextureTable)
