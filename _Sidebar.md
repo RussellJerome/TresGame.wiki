@@ -1,13 +1,13 @@
 # [Home](Home)
 
 ### Setup
-* [Prerequisites](Prerequisites)
-* [Installation](Installation)
-* [Updating the Project](Updating)
+## [Prerequisites](Prerequisites)
+## [Installation](Installation)
+## [Updating the Project](Updating)
 
 ### Tips
-* [Grouping files with PakChunks](Pakchunks)
-* [Exporting a Mod](Exporting)
+## [Grouping files with PakChunks](Pakchunks)
+## [Exporting a Mod](Exporting)
 
 ### Documentation
 * [Documentation](Documentation)
