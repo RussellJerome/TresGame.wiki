@@ -1,1 +1,1 @@
-[Documentation](VFX)
+[VFX](Documentation/VFX)
