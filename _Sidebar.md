@@ -17,7 +17,15 @@
         * DCC Houdini
         * DCC Maya
         * DCC Substance
-        * DCC Substance
-        * DCC Substance
-        * DCC Substance
+        * Other
+        * Outlook
+        * P4V
+        * Performance
+        * Task
+        * Texcom
+        * UE4
+        * UE4 Asset
+        * UE4 Attach
+        * UE4 Cascade
         * [Table of Contents - Texture Related](VFX-Artist-TextureTable)
+      * Prog
