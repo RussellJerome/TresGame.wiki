@@ -1,9 +1,11 @@
 * [Home](Home)
+#####Setup
 * [Prerequisites](Prerequisites)
 * [Installation](Installation)
-* [Updating](Updating)
-* [Pakchunks](Pakchunks)
-* [Exporting](Exporting)
+* [Updating the Project](Updating)
+#####Tips
+* [Grouping files with PakChunks](Pakchunks)
+* [Exporting a Mod](Exporting)
 * [Documentation](Documentation)
   * [VFX](VFX)
     * [Workflow](VFX-04-Workflow)
