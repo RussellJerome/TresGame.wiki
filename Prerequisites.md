@@ -1,2 +1,2 @@
-* Unreal Engine 4.17 (Any sub version should work: - 4.17.1, 4.17.2)
+* Unreal Engine 4.17 Custom Engine (https://github.com/KH3Modding/UnrealEngine-SquareEnix)
 * Visual Studio 2017
