@@ -9,7 +9,7 @@
 ### [Grouping files with PakChunks](Pakchunks)
 ### [Exporting a Mod](Exporting)
 
-### Documentation
-* [Documentation](Documentation)
+## Documentation
+### [Documentation](Documentation)
   * [VFX](VFX)
-    * [Workflow](VFX-04-Workflow)
+    > [Workflow](VFX-04-Workflow)
