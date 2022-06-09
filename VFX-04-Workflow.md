@@ -1,9 +1,9 @@
 # Welcome to the times!
-
+REDACTED
 # Working environment of the VFX Team
-
+REDACTED
 # VFX Group Member Composition
-
+REDACTED
 # VFX Team Workflow
 It summarizes the part and production flow in the effect production work, the window in charge and the link to the effect list, etc.
 If you join the effect team, please read it first.
@@ -28,11 +28,11 @@ In the case of cutscenes, the storyboard will be uploaded and you will recieve a
 ### ② Specification briefing session
 
 # Check flow on the actual machine
-
+REDACTED
 # About asset production
-
+REDACTED
 # Basic functions of the Particle System
-
+REDACTED
 # Frequently Asked Questions During Day Production
 
 # Daily Important Tasks
