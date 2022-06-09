@@ -1,2 +1,3 @@
-Documentation:
-[VFX](VFX)
+* [Documentation](Documentation)
+  * [VFX](VFX)
+    * [Workflow](VFX-04-Workflow)
