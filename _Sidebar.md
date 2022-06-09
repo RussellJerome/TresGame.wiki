@@ -14,4 +14,10 @@
   * [VFX](VFX)
     * [Workflow](VFX-04-Workflow)
       * Artist
+        * DCC Houdini
+        * DCC Maya
+        * DCC Substance
+        * DCC Substance
+        * DCC Substance
+        * DCC Substance
         * [Table of Contents - Texture Related](VFX-Artist-TextureTable)
