@@ -30,7 +30,7 @@
   * Physics
   * Player
   * QA
-  * [VFX](VFX)
+  * VFX
     * [Workflow](VFX-04-Workflow)
       * Artist
         * DCC Houdini
